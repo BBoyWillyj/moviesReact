@@ -1,21 +1,10 @@
-import MovieCard from "../components/MovieCard";
-
-function Home() {
-    const movies = [
-        { id: 1, title: "John Wick", release_date: "2020" },
-        { id: 2, title: "The Matrix", release_date: "1999" },
-        { id: 3, title: "Inception", release_date: "2010" },
-    ];
-
+function Favorite() {
     return (
-        <div className="home">
-            <div className="movie-grid">
-                {movies.map((movie) => (
-                    <MovieCard movie={movie} key={movie.id} />
-                ))}
-                 
-            </div>
-
+        <div>
+            <h2>No Favorite Movies Yet</h2>
+            <p>Start adding movies to your favorites and they will appear here!</p>
         </div>
-    );
+    )
 }
+
+export default Favorite;
